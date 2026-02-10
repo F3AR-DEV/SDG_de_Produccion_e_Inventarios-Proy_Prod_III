@@ -40,7 +40,7 @@ Para ejecutar y compilar este proyecto necesitas:
 Clona este repositorio en tu máquina local usando Git:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/F3AR-DEV/SDG_de_Produccion_e_Inventarios-Proy_Prod_III.git
 ```
 
 O descarga el código fuente como un archivo ZIP y extráelo.
